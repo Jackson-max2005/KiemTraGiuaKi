@@ -1,0 +1,8 @@
+INDEX VERSION 1.4+C:\Users\ADMIN\OneDrive\Desktop\KiemTra\.metadata\.plugins\org.eclipse.wst.jsdt.core\indexes
+42025293.index
+2039248918.index
+2314160440.index
+879592492.index
+1911158069.index
+4027060084.index
+3670760900.index
